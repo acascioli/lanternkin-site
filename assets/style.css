@@ -253,6 +253,13 @@ html:not(.js) .for-light { display: block; }
 .bottom h2 { margin: 24px 0 6px; font: inherit; font-weight: 660; color: var(--ink); }
 .bottom .vat { white-space: nowrap; font-size: 15px; color: var(--soft); }
 .bottom p:first-child { color: var(--ink); font-size: 18px; }
+.policy { padding: clamp(28px, 5vw, 72px) var(--side) clamp(64px, 8vw, 112px); }
+.policy > * { max-width: 40em; }
+.policy h1 { font-size: clamp(36px, 4.6vw, 60px); line-height: 1.06; }
+.policy .lead { margin-top: 18px; }
+.policy-promise { margin-top: 36px; font-size: 21px; line-height: 1.4; font-weight: 680; }
+.policy section { margin-top: 30px; }
+.policy h2 { margin-bottom: 4px; font: 680 21px/1.3 var(--text); letter-spacing: 0; }
 .choose { display: grid; place-items: center; min-height: 100vh; text-align: center; background: var(--land); }
 .choose a { display: inline-block; padding: 12px; }
 
